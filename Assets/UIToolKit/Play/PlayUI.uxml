@@ -1,0 +1,12 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="Container" picking-mode="Ignore" style="flex-grow: 1; border-top-width: 210px; border-right-width: 10px; border-bottom-width: 10px; border-left-width: 10px; border-left-color: rgb(30, 30, 30); border-right-color: rgb(30, 30, 30); border-top-color: rgb(30, 30, 30); border-bottom-color: rgb(30, 30, 30);">
+        <ui:VisualElement picking-mode="Ignore" name="PlayTexts" style="flex-grow: 1; position: absolute; height: 208px; width: 100%; top: -210px; white-space: normal; flex-direction: row;">
+            <ui:VisualElement picking-mode="Ignore" name="ScoreContainer" style="flex-grow: 1; width: 60%; height: 75%; position: absolute; top: 50%; translate: 0% -50%; left: 2%; border-left-color: rgb(117, 117, 117); border-right-color: rgb(117, 117, 117); border-top-color: rgb(117, 117, 117); border-bottom-color: rgb(117, 117, 117); border-top-width: 10px; border-right-width: 10px; border-bottom-width: 10px; border-left-width: 10px; border-top-left-radius: 72px; border-top-right-radius: 72px; border-bottom-right-radius: 72px; border-bottom-left-radius: 72px; background-color: rgb(255, 255, 255); justify-content: center; align-items: center; align-self: center; align-content: center;">
+                <ui:Label text="Score:0" name="ScoreText" style="-unity-text-align: middle-center; font-size: 64px; -unity-font-style: bold;"/>
+            </ui:VisualElement>
+            <ui:VisualElement picking-mode="Ignore" name="CountContainer" style="flex-grow: 1; width: 35%; height: 75%; position: absolute; top: 50%; translate: -100% -50%; left: 98%; border-left-color: rgb(117, 117, 117); border-right-color: rgb(117, 117, 117); border-top-color: rgb(117, 117, 117); border-bottom-color: rgb(117, 117, 117); border-top-width: 10px; border-right-width: 10px; border-bottom-width: 10px; border-left-width: 10px; border-top-left-radius: 72px; border-top-right-radius: 72px; border-bottom-right-radius: 72px; border-bottom-left-radius: 72px; background-color: rgb(255, 255, 255); justify-content: center; align-items: center; align-self: center; align-content: center;">
+                <ui:Label text="0ターン" name="CountText" style="-unity-text-align: middle-center; font-size: 64px; -unity-font-style: bold;"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
