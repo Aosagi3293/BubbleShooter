@@ -24,7 +24,7 @@ BubbleShooter
 3. 次のコマンドでリポジトリをクローンします。
 
    ```bash
-   git clone <リポジトリのURL>
+   git clone https://github.com/Aosagi3293/BubbleShooter.git
 
 ## 操作手順
 - スタート画面で Start ボタンをクリックしてゲームを始めます。
