@@ -26,6 +26,9 @@ BubbleShooter
    ```bash
    git clone https://github.com/Aosagi3293/BubbleShooter.git
 
+## 製作期間
+- 1週間
+
 ## 操作手順
 - スタート画面で Start ボタンをクリックしてゲームを始めます。
 - マウスを動かして発射方向を決めます。
